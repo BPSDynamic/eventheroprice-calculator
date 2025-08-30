@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .gradient-header {
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+  }
+
+  .gradient-button {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+  }
+
+  .gradient-results {
+    background: linear-gradient(135deg, #f8f9ff, #e8f4fd);
+  }
+
+  .gradient-recommended {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+  }
+
+  .input-focus:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+  }
+
+  .button-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(39, 174, 96, 0.3);
+  }
+
+  .pricing-option-hover:hover {
+    border-color: #3498db;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+}
